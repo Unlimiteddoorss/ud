@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/integrations/supabase/client.ts","./src/integrations/supabase/types.ts","./src/shared/ErrorBoundary.tsx","./src/theme/ThemeProvider.tsx","./src/theme/ThemeToggle.tsx"],"version":"5.9.2"}
